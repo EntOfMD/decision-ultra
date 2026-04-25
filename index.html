@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Decision Ultra</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./app.js"></script>
+  </head>
+  <body>
+    <div class="sidebar-overlay" id="overlay"></div>
+    <nav class="sidebar" id="sidebar">
+      <h3 style="margin-top: 0">Presets</h3>
+      <div
+        id="presetContainer"
+        style="overflow-y: auto; flex: 1; padding-right: 5px"
+      ></div>
+      <button id="savePresetBtn" class="btn btn-save">SAVE CURRENT LIST</button>
+    </nav>
+
+    <canvas id="confettiCanvas"></canvas>
+
+    <div class="app-container">
+      <div class="nav-header">
+        <button class="menu-btn" id="menuOpen">☰</button>
+        <div class="title-banner" style="margin: 0">Decision Ultra</div>
+        <div style="width: 44px"></div>
+      </div>
+
+      <section class="card" id="wheelCard">
+        <div class="wheel-box">
+          <svg id="pointer" viewBox="0 0 30 30">
+            <path d="M15 30L0 0h30z" />
+          </svg>
+          <canvas id="wheelCanvas"></canvas>
+        </div>
+        <div id="result-banner">READY?</div>
+        <button id="spinBtn" class="btn btn-spin">SPIN</button>
+      </section>
+
+      <section class="card" id="listCard">
+        <button id="addBtn" class="btn btn-add">+ ADD OPTION</button>
+        <div id="listContainer"></div>
+        <div class="history-list" id="historyList"></div>
+      </section>
+    </div>
+    <script>
+      initializeApp();
+    </script>
+  </body>
+</html>
